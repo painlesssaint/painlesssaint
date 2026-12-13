@@ -23,67 +23,11 @@ Hey there! I'm **Alejo Torrado**, a developer &amp; entrepreneur.
 <h2 align="center">Core Skills</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,rust,swift,react,nextjs,nodejs,fastapi,postgres,redis,docker,linux,arduino,git&theme=dark&perline=14" alt="Main stack" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,rust,swift,ts,pytorch,fastapi,nodejs,postgres,redis,docker,linux,arduino,git&theme=dark&perline=14" alt="Main stack" />
 </p>
 
-<p align="center"><b>LANGUAGES</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Swift-000000?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-</p>
-
-<p align="center"><b>ML &amp; SYSTEMS</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Apple_Silicon_%2F_Metal-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple Silicon / Metal" />
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-</p>
-
-<p align="center"><b>FRONTEND</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/Sass-000000?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" />
-  <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-</p>
-
-<p align="center"><b>BACKEND</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Spring_Boot-000000?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/.NET-000000?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="REST API" />
-  <img src="https://img.shields.io/badge/RPC-000000?style=for-the-badge&logo=protocolsdotio&logoColor=white" alt="RPC" />
-</p>
-
-<p align="center"><b>DATABASES</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MariaDB-000000?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
-  <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Redis-000000?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-</p>
-
-<p align="center"><b>TOOLS &amp; HARDWARE</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Azure-000000?style=for-the-badge" alt="Azure" />
-  <img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge" alt="AWS" />
-  <img src="https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-</p>
+- **languages**: Python • C++ • Rust • Swift • JavaScript • TypeScript • SQL
+- **ml &amp; systems**: PyTorch • ONNX • CUDA • pybind11 • MLX • Continuous Batching • Autograd
+- **backend**: FastAPI • Node.js • Express • REST APIs • RPC
+- **databases**: SQLite • PostgreSQL • Redis
+- **tools &amp; hardware**: Arduino / ESP32 • Git • Docker • Linux • Apple Silicon / Metal • Vite • Electron
