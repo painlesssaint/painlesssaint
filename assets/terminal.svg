@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540">
+  <style>
+    text { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace; font-size: 15px; white-space: pre; }
+    .prompt { fill: #d7c46a; }
+    .cmd { fill: #e6e6e6; }
+    .steam { fill: #8fbf7f; }
+    .cup { fill: #d7c46a; }
+    .logo { fill: #8fbf7f; font-weight: bold; }
+    .title { fill: #d7c46a; font-size: 16px; }
+    .label { fill: #d7c46a; }
+    .value { fill: #d4d4d4; }
+    .text { fill: #d4d4d4; }
+    .hl { fill: #d7c46a; text-decoration: underline; }
+    .tab { fill: #e6e6e6; font-size: 13px; font-family: 'Segoe UI', Arial, sans-serif; }
+    .fade { animation: fade .5s ease-out backwards; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <!-- window -->
+  <rect x="0.5" y="0.5" width="1099" height="539" rx="10" fill="#0c0c0c" stroke="#2e2e2e"/>
+  <path d="M0.5 44 V10.5 a10 10 0 0 1 10 -10 H1089.5 a10 10 0 0 1 10 10 V44 Z" fill="#1c1c1c"/>
+  <rect x="12" y="7" width="270" height="37" rx="6" fill="#0c0c0c"/>
+  <text x="26" y="31" class="tab"><tspan fill="#d7c46a">&gt;_</tspan>  alejo@torrado: ~</text>
+  <text x="262" y="31" class="tab" fill="#999">✕</text>
+  <text x="302" y="32" class="tab" style="font-size:18px">+</text>
+  <text x="980" y="30" class="tab">—</text>
+  <rect x="1023" y="17" width="11" height="11" fill="none" stroke="#e6e6e6"/>
+  <text x="1068" y="31" class="tab">✕</text>
+
+  <!-- command -->
+  <text x="40" y="92"><tspan class="prompt">alejo@torrado:~$</tspan><tspan class="cmd"> fastfetch</tspan></text>
+
+  <!-- ascii: colombian coffee -->
+  <g class="fade" style="animation-delay:.2s">
+    <text x="40" y="150" class="steam">                 )    (     )</text>
+    <text x="40" y="170" class="steam">                (    ) )   (</text>
+    <text x="40" y="190" class="steam">                 )  ( (     )</text>
+    <text x="40" y="210" class="cup">            .-'''''''''''''''''-.</text>
+    <text x="40" y="230" class="cup">         .-'  ooxxooiixxooiixxoo '-.</text>
+    <text x="40" y="250" class="cup">        |'-..___________________..-'|___</text>
+    <text x="40" y="270" class="cup">        |  ++iixx++oo++iixx++oo++i  |   \</text>
+    <text x="40" y="290" class="cup">        |  oo++iixxoo++iixxoo++ii+  |    |</text>
+    <text x="40" y="310"><tspan class="cup">        |  ++   </tspan><tspan class="logo">M A N T O R</tspan><tspan class="cup">   ++  |    |</tspan></text>
+    <text x="40" y="330" class="cup">        |  xxiioo++xxiioo++xxiioo+  |___/</text>
+    <text x="40" y="350" class="cup">        |  ++iixx++oo++iixx++oo++i  |</text>
+    <text x="40" y="370" class="cup">         \  ~-~-~-~-~-~-~-~-~-~-~  /</text>
+    <text x="40" y="390" class="cup">      ____\_______________________/____</text>
+    <text x="40" y="410" class="cup">     (_________________________________)</text>
+  </g>
+
+  <!-- info -->
+  <g class="fade" style="animation-delay:.4s">
+    <text x="440" y="140" class="title">alejo@torrado</text>
+    <line x1="440" y1="150" x2="577" y2="150" stroke="#d4d4d4" stroke-width="1"/>
+  </g>
+  <text x="440" y="178" class="fade" style="animation-delay:.5s"><tspan class="label">OS:</tspan><tspan class="value"> Café OS 18 (Colombia Edition) x86_64</tspan></text>
+  <text x="440" y="198" class="fade" style="animation-delay:.6s"><tspan class="label">Role:</tspan><tspan class="value"> developer &amp; entrepreneur</tspan></text>
+  <text x="440" y="218" class="fade" style="animation-delay:.7s"><tspan class="label">Uptime:</tspan><tspan class="value"> 18 years</tspan></text>
+  <text x="440" y="238" class="fade" style="animation-delay:.8s"><tspan class="label">Location:</tspan><tspan class="value"> Bogotá, Colombia</tspan></text>
+  <text x="440" y="258" class="fade" style="animation-delay:.9s"><tspan class="label">Terminal:</tspan><tspan class="value"> Linux Terminal</tspan></text>
+  <text x="440" y="278" class="fade" style="animation-delay:1s"><tspan class="label">Company:</tspan><tspan class="value"> MANTOR (founder &amp; CTO)</tspan></text>
+  <text x="440" y="298" class="fade" style="animation-delay:1.1s"><tspan class="label">Learning:</tspan><tspan class="value"> Machine Learning, AI</tspan></text>
+
+  <g class="fade" style="animation-delay:1.3s">
+    <text x="440" y="340" class="text">I build AI and web products independently. I'm founder &amp; CTO</text>
+    <text x="440" y="362" class="text">at <tspan class="hl">MANTOR</tspan>, an AI algorithm agency specializing in marketing,</text>
+    <text x="440" y="384" class="text">trading, mathematics, and design.</text>
+    <text x="440" y="418" class="text">Currently working to improve the agency while expanding my</text>
+    <text x="440" y="440" class="text">knowledge of ML and AI.</text>
+  </g>
+
+  <!-- palette -->
+  <g class="fade" style="animation-delay:1.5s">
+    <rect x="440" y="462" width="26" height="14" fill="#1c1c1c"/>
+    <rect x="466" y="462" width="26" height="14" fill="#e06c75"/>
+    <rect x="492" y="462" width="26" height="14" fill="#8fbf7f"/>
+    <rect x="518" y="462" width="26" height="14" fill="#d7c46a"/>
+    <rect x="544" y="462" width="26" height="14" fill="#61afef"/>
+    <rect x="570" y="462" width="26" height="14" fill="#c678dd"/>
+    <rect x="596" y="462" width="26" height="14" fill="#56b6c2"/>
+    <rect x="622" y="462" width="26" height="14" fill="#d4d4d4"/>
+  </g>
+
+  <!-- final prompt -->
+  <text x="40" y="505" class="prompt">alejo@torrado:~$</text>
+  <rect x="190" y="492" width="9" height="17" fill="#d4d4d4" class="cursor"/>
+</svg>
